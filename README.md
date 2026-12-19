@@ -5,7 +5,7 @@ A lightweight React practice project built to explore and demonstrate global sta
 ## Live Demo
 [View Live App](https://sk-nayaz.github.io/context-api)
 
-## What This Project Covers
+## What This Covers
 * **Auth Flow (`LoginContext`):** Shares `username`, `showprofile`, `setUsername`, and `setShowprofile` across sibling components (`Login` and `Profile`).
 * **Theme Switching (`ThemeContext`):** Nested provider pattern toggling between light and dark modes across the entire app.
 * **Custom UI Touches:** Animated gradient button shimmer and a cursor-reactive snowfall trail.
